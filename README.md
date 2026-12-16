@@ -49,37 +49,21 @@ MongoDB stores user accounts, projects, and documents. Mongoose provides schemas
 
 ## 5. Project Structure
 
-```text
 StackGuide/
-â”‚
-â”œâ”€â”€ backend/
-â”‚   â”œâ”€â”€ config/
-â”‚   â”‚   â””â”€â”€ db.js
-â”‚   â”œâ”€â”€ middleware/
-â”‚   â”‚   â””â”€â”€ authMiddleware.js
-â”‚   â”œâ”€â”€ models/
-â”‚   â”‚   â”œâ”€â”€ User.js
-â”‚   â”‚   â”œâ”€â”€ Project.js
-â”‚   â”‚   â””â”€â”€ Document.js
-â”‚   â”œâ”€â”€ routes/
-â”‚   â”‚   â”œâ”€â”€ authRoutes.js
-â”‚   â”‚   â”œâ”€â”€ projectRoutes.js
-â”‚   â”‚   â””â”€â”€ documentRoutes.js
-â”‚   â”œâ”€â”€ server.js
-â”‚   â””â”€â”€ package.json
-â”‚
-â”œâ”€â”€ frontend/
-â”‚   â”œâ”€â”€ public/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”‚   â”œâ”€â”€ App.jsx
-â”‚   â”‚   â”œâ”€â”€ App.css
-â”‚   â”‚   â””â”€â”€ index.js
-â”‚   â”œâ”€â”€ webpack.config.cjs
-â”‚   â””â”€â”€ package.json
-â”‚
-â”œâ”€â”€ .gitignore
-â””â”€â”€ README.md
-```
+|-- backend/
+|   |-- config/
+|   |-- middleware/
+|   |-- models/
+|   |-- routes/
+|   `-- server.js
+|-- frontend/
+|   |-- public/
+|   |-- src/
+|   |-- webpack.config.cjs
+|   `-- package.json
+|-- .gitignore
+`-- README.md
+
 
 ## 6. Database Models and Relationships
 
