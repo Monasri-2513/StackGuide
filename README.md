@@ -49,6 +49,10 @@ MongoDB stores user accounts, projects, and documents. Mongoose provides schemas
 
 ## 5. Project Structure
 
+
+## 5. Project Structure
+
+```text
 StackGuide/
 |-- backend/
 |   |-- config/
@@ -63,7 +67,7 @@ StackGuide/
 |   `-- package.json
 |-- .gitignore
 `-- README.md
-
+```
 
 
 
