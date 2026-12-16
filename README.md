@@ -47,8 +47,6 @@ MongoDB stores user accounts, projects, and documents. Mongoose provides schemas
 - Protected API routes verify the user's identity.
 - Project and document operations are restricted to the authenticated user's records.
 
-## 5. Project Structure
-
 
 ## 5. Project Structure
 
