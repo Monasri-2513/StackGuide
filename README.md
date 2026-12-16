@@ -6,6 +6,10 @@ StackGuide is a MERN-stack web application designed to organize engineering proj
 
 It helps users maintain project information, manage technical documents, and make engineering knowledge easier to access during project handovers.
 
+## Application Screenshot
+
+![StackGuide Dashboard](screenshots/dashboard.png)
+
 ## 2. Features
 
 - **User Authentication:** User registration, login, and logout using JWT authentication.
